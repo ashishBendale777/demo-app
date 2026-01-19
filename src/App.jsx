@@ -5,19 +5,21 @@ import MyAppBar from './MyAppBar'
 import { Box } from '@mui/material'
 import { Route, Routes } from 'react-router-dom'
 import Products from './pages/Products'
+import DrawerLayout from './componant/DrawerLayout'
 
 const App = () => {
   return (
-    <di>
-      <MyAppBar />
+    <>
+      <DrawerLayout/>
+      {/* <MyAppBar />
       <Box mt={8}>
         <Routes>
           <Route path='/' element={<Home />} />
           <Route path='/about' element={<About />} />
           <Route path='/product' element={<Products/>} />
-        </Routes>
-      </Box>
-    </di>
+        </Routes> */}
+      {/* </Box> */}
+    </>
   )
 }
 
