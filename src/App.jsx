@@ -6,11 +6,13 @@ import { Box } from '@mui/material'
 import { Route, Routes } from 'react-router-dom'
 import Products from './pages/Products'
 import DrawerLayout from './componant/DrawerLayout'
+import RegisterForm from './auth/RegisterForm'
 
 const App = () => {
   return (
     <>
-      <DrawerLayout/>
+      <RegisterForm/>
+      {/* <DrawerLayout/> */}
       {/* <MyAppBar />
       <Box mt={8}>
         <Routes>
