@@ -32,10 +32,11 @@ const MyAppBar = () => {
                         flex={2}
                         gap={2}
                     >
-                        <Button onClick={()=> navigate("/")} color="inherit">Home</Button>
-                        <Button onClick={()=> navigate("/product")} color="inherit">Products</Button>
-                        <Button onClick={()=> navigate("/about")} color="inherit">About</Button>
+                        <Button onClick={() => navigate("/")} color="inherit">Home</Button>
+                        <Button onClick={() => navigate("/product")} color="inherit">Products</Button>
+                        <Button onClick={() => navigate("/about")} color="inherit">About</Button>
                         <Button color="inherit">Settings</Button>
+                        <Button onClick={() => navigate("/orders")} color='inherit'>Orders</Button>
                     </Box>
 
                     {/* RIGHT SECTION */}
@@ -60,7 +61,7 @@ const MyAppBar = () => {
                     </Box>
                 </Toolbar>
             </AppBar>
-        </div>
+        </div >
     )
 }
 

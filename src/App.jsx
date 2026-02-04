@@ -7,20 +7,22 @@ import { Route, Routes } from 'react-router-dom'
 import Products from './pages/Products'
 import DrawerLayout from './componant/DrawerLayout'
 import RegisterForm from './auth/RegisterForm'
+import Orders from './pages/Orders'
 
 const App = () => {
   return (
     <>
-      <RegisterForm/>
+      {/* <RegisterForm/> */}
       {/* <DrawerLayout/> */}
-      {/* <MyAppBar />
+      <MyAppBar />
       <Box mt={8}>
         <Routes>
           <Route path='/' element={<Home />} />
           <Route path='/about' element={<About />} />
-          <Route path='/product' element={<Products/>} />
-        </Routes> */}
-      {/* </Box> */}
+          <Route path='/product' element={<Products />} />
+          <Route path='/orders' element={<Orders/>} />
+        </Routes>
+        </Box>
     </>
   )
 }
