@@ -37,6 +37,7 @@ const MyAppBar = () => {
                         <Button onClick={() => navigate("/about")} color="inherit">About</Button>
                         <Button color="inherit">Settings</Button>
                         <Button onClick={() => navigate("/orders")} color='inherit'>Orders</Button>
+                        <Button onClick={() => navigate("/shop")} color='inherit'>Shop</Button>
                     </Box>
 
                     {/* RIGHT SECTION */}

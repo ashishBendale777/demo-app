@@ -8,7 +8,7 @@ import Products from './pages/Products'
 import DrawerLayout from './componant/DrawerLayout'
 import RegisterForm from './auth/RegisterForm'
 import Orders from './pages/Orders'
-
+import Shop from "./pages/Shop"
 const App = () => {
   return (
     <>
@@ -21,6 +21,7 @@ const App = () => {
           <Route path='/about' element={<About />} />
           <Route path='/product' element={<Products />} />
           <Route path='/orders' element={<Orders/>} />
+          <Route path='/shop' element={<Shop/>} />
         </Routes>
         </Box>
     </>
